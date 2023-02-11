@@ -24,6 +24,7 @@ _[filename] -> replace a .bor file (use ./test/main.bor for testing) or leave it
 git clone https://github.com/nav343/Boron.bor.git
 cd ./Boron.bor
 yarn        # to install all the packages to ./node_modules
+tsc         # compile ts to js
 yarn build
 
 # This will create a dist/build folder.
@@ -34,6 +35,7 @@ yarn build
 git clone https://github.com/nav343/Boron.bor.git
 cd ./Boron.bor
 yarn        # to install all the packages to ./node_modules
+tsc         # compile ts to js
 yarn build
 
 ./dist/build/boron-linux [filename or '']
@@ -45,6 +47,7 @@ yarn build
 git clone https://github.com/nav343/Boron.bor.git
 cd ./Boron.bor
 yarn        # to install all the packages to ./node_modules
+tsc         # compile ts to js
 yarn build
 
 ./dist/build/boron-macos [filename or '']
