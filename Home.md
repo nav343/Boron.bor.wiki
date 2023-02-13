@@ -30,4 +30,4 @@ Boron is a general purpose, easy to learn, programming language written in Types
 
 [here]: <https://github.com/nav343/Boron.bor>
 [home]: <https://github.com/nav343/Boron.bor/wiki/>
-[docs]: <https://github.com/nav343/Boron.bor/wiki/Docs>
+[docs]: <https://github.com/nav343/Boron.bor/wiki/Documentation>
