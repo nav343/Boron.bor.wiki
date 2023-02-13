@@ -18,6 +18,7 @@ Boron is cross-platform, which means that you can use it on any system you want 
 * ### Installation
 - #### Prerequisites
 Requires NodeJS, pkg, yarn, typescript compiler (tsc) for building.
+
 _[filename] -> replace a .bor file (use ./test/main.bor for testing) or leave it empty for entering repl more_
   - ### **Windows [Not Tested]**
 ```sh
