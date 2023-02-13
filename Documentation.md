@@ -11,6 +11,8 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 
 [Functions](#functions) - Functions (declaration, usage and built-ins)
 
+[Native Functions](#nativefunctions) - Native functions available in boronlang.
+
 ***
 # Basic
 Boron is cross-platform, which means that you can use it on any system you want (Windows, Linux or Mac). The language is dynamically typed programming language and assigns the variable type on runtime depending on the value.
@@ -57,7 +59,38 @@ yarn build
 _If you encounter a folder not file, run `tsc` first and then compiling again._
 
 # Types
-### Boron has 5 types which are
+Boron has 5 types which are
 `string`, `boolean`, `number`, `null` and `object`
 
 As mentioned above, boron is a **dynamically** typed programming language, so you don't need to specify any of the above types, boron automatically assigns the type at runtime.
+
+# Variables
+In programming, a variable is a value that can change, depending on conditions or on information passed to the program. In boron, variables can be assigned using either the `let` keyword or the `const` keyword.
+
+Variables assigned with the `let` are mutable meaning that their value can be changed and variables assigned with the `const` keyword are immutable meaning that their value cannot be changed, no variable can be re-assigned but their values can be changed (only if it is mutable).
+
+Variable value can be of type `int`, `float`, `string` or `object`.
+`int`    stands for Integers and can store integer values, like 10, 12332, etc (plz note that -ve numbers are not supported at the moment)
+
+`float`  stands for floating point numbers and can store decimal (.) values, like 123.2, 123.12312, etc
+
+`string` as the name suggests, stores string values (enclosed in "), like "hi there". At the moment boron only supports `"___"`. String can be multi line or single line.
+
+`object` stores key value pairs, like `{ name: "nav343" }`, here "name" is the key and "nav343" is the value, the value can be of any type.
+
+Example:
+```
+$ this value can be modified
+let intVar = 1234;
+
+$ this cannot be modified
+const floatVar = 234.3243;
+
+let name = "nav343";
+name = "nice name nav343"
+
+const info = {
+  name: "nicename",
+  age: 123456
+}
+```
