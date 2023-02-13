@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://github.com/nav343/Boron.bor/blob/main/assets/boron_logo.png" style="border-radius: 300px" width=200 height=200></img>
+</p>
+
 # **✨ Boron V1 is here!!**
 
 ### About Boron
@@ -8,12 +12,14 @@ Boron is a general purpose, easy to learn, programming language written in Types
 - Easy to learn
 - Simple and easy syntax
 - Offers many useful functions _out of the box_
-- ~~blazingly~~ fast (definitely a match for other popular languages)
-- Pretty small.....(just 45mbs maybe without compressing)
+- ~~blazingly~~ fast (definitely _not_ a match for other popular languages)
+- Pretty small.....(just 45mbs maybe, without compressing)
 ***
 
 ### Docs
-**Get Started** [here][getStarted]
+**Home** [_this page_][home]
+
+**Read the docs** [here][docs]
 ***
 
 ### Editor Setup
@@ -23,3 +29,5 @@ Boron is a general purpose, easy to learn, programming language written in Types
 | boron.vim | https://github.com/nav343/boron.vim |
 
 [here]: <https://github.com/nav343/Boron.bor>
+[home]: <https://github.com/nav343/Boron.bor/wiki/>
+[docs]: <https://github.com/nav343/Boron.bor/wiki/Docs>
