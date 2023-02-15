@@ -73,13 +73,21 @@ In programming, a variable is a value that can change, depending on conditions o
 Variables assigned with the `let` are mutable meaning that their value can be changed and variables assigned with the `const` keyword are immutable meaning that their value cannot be changed, no variable can be re-assigned but their values can be changed (only if it is mutable).
 
 Variable value can be of type `int`, `float`, `string` or `object`.
-`int`    stands for Integers and can store integer values, like 10, 12332, etc (plz note that -ve numbers are not supported at the moment)
+
+`int`    stands for Integers and can store integer values, like 10, 12332, etc (note that -ve numbers are not supported at the moment)
 
 `float`  stands for floating point numbers and can store decimal (.) values, like 123.2, 123.12312, etc
 
 `string` as the name suggests, stores string values (enclosed in "), like "hi there". At the moment boron only supports `"___"`. String can be multi line or single line.
 
-`object` stores key value pairs, like `{ name: "nav343" }`, here "name" is the key and "nav343" is the value, the value can be of any type.
+`object` stores key value pairs, like `{ name: "nav343" }`, here "name" is the key and "nav343" is the value, the value can be of any type. Short hand values are valid, for example:
+```
+const name = "nav343";
+const info = {
+  name,
+  age: 1
+};
+```
 
 Example:
 ```
@@ -91,9 +99,11 @@ const floatVar = 234.3243;
 
 let name = "nav343";
 name = "nice name nav343"
+let shortHandName = "nice name";
 
 const info = {
   name: "nicename",
-  age: 123456
-}
+  age: 123456,
+  shortHandName
+};
 ```
