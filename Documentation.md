@@ -14,7 +14,7 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 [Native Functions](#nativefunctions) - Native functions available in boronlang.
 
 ***
-# Basic
+# Basics
 
 Boron is a cross-platform, easy to learn, fast and light weight programming language _made for fun_. Boron interpreter is available for Windows, MacOS and Linux.
 
