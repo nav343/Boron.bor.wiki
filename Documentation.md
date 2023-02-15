@@ -15,7 +15,10 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 
 ***
 # Basic
-Boron is cross-platform, which means that you can use it on any system you want (Windows, Linux or Mac). The language is dynamically typed programming language and assigns the variable type on runtime depending on the value.
+
+Boron is a cross-platform, easy to learn, fast and light weight programming language _made for fun_. Boron interpreter is available for Windows, MacOS and Linux.
+
+Boron is dynamically typed and assigns the variable type at runtime depending on the value provided.
 
 * ### Installation
 - #### Prerequisites
