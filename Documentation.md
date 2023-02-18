@@ -67,6 +67,8 @@ Boron has 5 types which are
 
 As mentioned above, boron is a **dynamically** typed programming language, so you don't need to specify any of the above types, boron automatically assigns the type at runtime.
 
+You can check the variable's type by using the `typeof()` [_native function_](#nativefunctions)
+
 # Variables
 In programming, a variable is a value that can change, depending on conditions or on information passed to the program. In boron, variables can be assigned using either the `let` keyword or the `const` keyword.
 
@@ -88,6 +90,7 @@ const info = {
   age: 1
 };
 ```
+Later you can access `name` by `info.name` and `age` by `info.age`
 
 Example:
 ```
@@ -106,4 +109,5 @@ const info = {
   age: 123456,
   shortHandName
 };
+print(info.name, info.age, info.shortHandName)
 ```
