@@ -3,15 +3,14 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 
 
 ## Index
-[Basics & Installation](#basics) - Installing the Boron programming language.
 
-[Types](#types) - Basic built in types.
-
-[Variables](#variables) - Variable declaration.
-
-[Functions](#functions) - Functions (declaration, usage and built-ins)
-
-[Native Functions](#nativefunctions) - Native functions available in boronlang.
+| Page | Short-Note |
+| ------ | ------ |
+| [Basic and Installation](#basics) | Introduction and installing the Boron programming language. |
+| [Types](#types) | Basic built in types. |
+| [Variables](#variables) | Variable declaration. |
+| [Functions](#functions) | Functions (declaration, usage and built-ins) |
+| [Native Functions](#nativefunctions) | Native functions available in boronlang.|
 
 ***
 # Basics
