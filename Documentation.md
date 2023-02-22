@@ -9,7 +9,7 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 | [Basic and Installation](#basics) | Introduction and installing the Boron programming language. |
 | [Types](#types) | Basic built in types. |
 | [Variables](#variables) | Variable declaration. |
-| [Functions](#functions) | Functions (declaration, usage and built-ins) |
+| [Functions](#functions) | Functions (declaration, usage) |
 | [Native Functions](#nativefunctions) | Native functions available in boronlang (literally all of 'em).|
 
 ***
@@ -133,3 +133,5 @@ Now you can use these 2 variables anywhere inside that function `scope` (inside 
 
 For calling the function, you just have to type the name, followed by parentheses and arguments inside them _(if any)_.
 Arguments are separated by commas `,`
+
+# Native Functions
