@@ -138,5 +138,11 @@ Arguments are separated by commas `,`
 Some functions in boron programming language are reserved and are provided out of the box and can be used anywhere inside your project without needing to import any other file(s). Here is the list of all (that are available in the latest version) the built-in functions/ native functions -
 | Name | Description | Parameters | Required Params |
 |------|-------------|------------|-----------------|
-| print  | Prints the given value to the console  | Pass in as many params you want | None      |
-| typeof | Returns the type of the value provided | `value` -> anything             | Required  |
+| `print`  | Prints the given value to the console  | Pass in as many params you want | None      |
+| `typeof` | Returns the type of the value provided | `value` -> anything             | Required  |
+| `input`  | Takes input from the user              | `message` -> string             | Required  |
+| `getPass`| Same as `input` but doesn't echo what the user is typing, can be used for passwords | `message` -> string | Required |
+| `writeFile` | Writes the given data to a file in the directory | `fileName` -> Name of the file, `contents` -> The data you want to write to `fileName` | Required |
+| `readFile` | Reads the contents of a file | `fileName` -> Name of the file you want to read | Required |
+| `TIME` | Returns a formatted string containing current hour, minute and second - <HH:MM:SS> | None | None |
+| `clearScr` | Clears down the terminal session | None | None |
