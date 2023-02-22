@@ -10,7 +10,7 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 | [Types](#types) | Basic built in types. |
 | [Variables](#variables) | Variable declaration. |
 | [Functions](#functions) | Functions (declaration, usage) |
-| [Native Functions](#nativefunctions) | Native functions available in boronlang (literally all of 'em).|
+| [Native Functions](#native-functions) | Native functions available in boronlang (literally all of 'em).|
 
 ***
 # Basics
@@ -135,3 +135,8 @@ For calling the function, you just have to type the name, followed by parenthese
 Arguments are separated by commas `,`
 
 # Native Functions
+Some functions in boron programming language are reserved and are provided out of the box and can be used anywhere inside your project without needing to import any other file(s). Here is the list of all (that are available in the latest version) the built-in functions/ native functions -
+| Name | Description | Parameters | Required Params |
+|------|-------------|------------|-----------------|
+| print  | Prints the given value to the console  | Pass in as many params you want | None      |
+| typeof | Returns the type of the value provided | `value` -> anything             | Required  |
