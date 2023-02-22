@@ -10,7 +10,7 @@ A step-by-step guide to mastering Boron programming language. We will look at al
 | [Types](#types) | Basic built in types. |
 | [Variables](#variables) | Variable declaration. |
 | [Functions](#functions) | Functions (declaration, usage and built-ins) |
-| [Native Functions](#nativefunctions) | Native functions available in boronlang.|
+| [Native Functions](#nativefunctions) | Native functions available in boronlang (literally all of 'em).|
 
 ***
 # Basics
@@ -110,3 +110,26 @@ const info = {
 };
 print(info.name, info.age, info.shortHandName)
 ```
+
+# Functions
+A function is simply a “chunk” of code that you can use over and over again, rather than writing it out multiple times.
+In boron you can use the `func` keyword, followed by an identifier and then by the body, to declare a function. For example -
+```
+func welcomeNewUser(name, otherInfo) {
+  print(name)
+  print(otherInfo)
+}
+const otherInfo = {
+  age: 123,
+  hobby: "making languages"
+};
+
+welcomeNewUser("nav343", otherInfo.age)
+welcomeNewUser("nav343", otherInfo.hobby)
+```
+Here `welcomeNewUser` is a function which takes in **2** arguments - `name` and `otherInfo`, notice how you don't need to specify a type of these arguments.
+
+Now you can use these 2 variables anywhere inside that function `scope` (inside those `{...}` basically).
+
+For calling the function, you just have to type the name, followed by parentheses and arguments inside them _(if any)_.
+Arguments are separated by commas `,`
