@@ -58,8 +58,6 @@ yarn build
 ./dist/build/boron-macos [filename or '']
 ```
 
-_If you encounter a folder not file, run `tsc` first and then compiling again._
-
 # Types
 Boron has 5 types which are
 `string`, `boolean`, `number`, `null` and `object`
@@ -146,3 +144,4 @@ Some functions in boron programming language are reserved and are provided out o
 | `readFile` | Reads the contents of a file | `fileName` -> Name of the file you want to read | Required |
 | `TIME` | Returns a formatted string containing current hour, minute and second - <HH:MM:SS> | None | None |
 | `clearScr` | Clears down the terminal session | None | None |
+| `exit` | Kills the current process with the code provided | code -> 0 or 1 | None (defaults to 0) |
