@@ -87,7 +87,7 @@ const info = {
   age: 1
 };
 ```
-Later you can access `name` by `info.name` and `age` by `info.age`
+Later you can access `name` by `info::name` and `age` by `info::age`
 
 Example:
 ```
@@ -106,7 +106,7 @@ const info = {
   age: 123456,
   shortHandName
 };
-print(info.name, info.age, info.shortHandName)
+print(info::name, info::age, info::shortHandName)
 ```
 
 # Functions
@@ -122,8 +122,8 @@ const otherInfo = {
   hobby: "making languages"
 };
 
-welcomeNewUser("nav343", otherInfo.age)
-welcomeNewUser("nav343", otherInfo.hobby)
+welcomeNewUser("nav343", otherInfo::age)
+welcomeNewUser("nav343", otherInfo::hobby)
 ```
 Here `welcomeNewUser` is a function which takes in **2** arguments - `name` and `otherInfo`, notice how you don't need to specify a type of these arguments.
 
